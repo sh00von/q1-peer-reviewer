@@ -29,12 +29,15 @@ npx skills add sh00von/q1-peer-reviewer
 
 ```text
 q1-peer-reviewer/
-├── SKILL.md                                     # 3-stage multi-agent orchestration instructions
 ├── README.md
-└── references/
-    ├── editorial-triage-and-routing.md          # Desk-reject rubric & dynamic specialist dispatch matrix
-    ├── specialist-reviewer-playbooks.md         # Domain-specific Q1 flaw-hunting checklists
-    └── report-and-rewrite-templates.md          # Scorecard, P0/P1/P2 roadmap & rewrite templates
+├── LICENSE
+└── skills/
+    └── q1-peer-reviewer/
+        ├── SKILL.md                             # 3-stage multi-agent orchestration instructions
+        └── references/
+            ├── editorial-triage-and-routing.md  # Desk-reject rubric & dynamic specialist dispatch matrix
+            ├── specialist-reviewer-playbooks.md # Domain-specific Q1 flaw-hunting checklists
+            └── report-and-rewrite-templates.md  # Scorecard, P0/P1/P2 roadmap & rewrite templates
 ```
 
 ## License
